@@ -1,11 +1,12 @@
 # Web Development Practical (Set B)
-**University:** Rungta Internation Skills University
-**School:** SOCSE
-**Course:** Web Development: HTML, CSS, JavaScript
-**Couse Code:** RU-100-01-00002-V2
-**Student Name:** Satyam Kumar Pandey
-**ERP:** RU-26-00165
-**Program:** B.Tech Computer Science and Engineering CSE AI & ML IBM 
+
+**University:** Rungta Internation Skills University  
+**School:** SOCSE  
+**Course:** Web Development: HTML, CSS, JavaScript  
+**Couse Code:** RU-100-01-00002-V2  
+**Student Name:** Satyam Kumar Pandey  
+**ERP:** RU-26-00165  
+**Program:** B.Tech Computer Science and Engineering CSE AI & ML IBM   
 
 This repository contains five practical projects for the Web Development
 Laboratory, covering HTML, HTML5 forms, CSS, JavaScript, and website
