@@ -57,7 +57,7 @@ and contact information.
 ## Folder Structure
 
 ``` text
-Web_Development_Practical_Set_C/
+Web_Development_Practical_Set_B/
 ├── practical1-travel.html
 ├── practical2-event-registration.html
 ├── practical3-course-page.html
