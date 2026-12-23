@@ -71,28 +71,3 @@ Web_Development_Practical_Set_C/
         └── fest-banner.svg
 ```
 
-## How to Run
-
-1.  Clone or download this repository.
-2.  Open the required HTML file in a modern web browser.
-3.  For Practical 3, keep the HTML and CSS files in the same folder.
-4.  For Practical 5, preserve the `css` and `images` folders, then open
-    `practical5-campus-fest/index.html`.
-
-No additional libraries are required.
-
-## Technologies Used
-
--   HTML5
--   CSS3
--   JavaScript
--   SVG
-
-## Note
-
-The contact details in Practical 5 are sample details for demonstration.
-Replace them with the actual event information if needed.
-
-------------------------------------------------------------------------
-
-Created for the Web Development Laboratory practical work.
